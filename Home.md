@@ -8,6 +8,10 @@
 - 2021-10-22 : 😨🥶🥵😡👻
 - [2021-10-23](https://github.com/deokgu/deokgu/wiki/2021-10-23) : 🤗
 
+<br>
+
+- [2021-10-25](https://github.com/deokgu/deokgu/wiki/2021-10-25) : 😁
+
 </details>
 
 <br>
