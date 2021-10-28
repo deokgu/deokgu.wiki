@@ -12,7 +12,9 @@
 
 - [2021-10-25](https://github.com/deokgu/deokgu/wiki/2021-10-25) : 😁
 - [2021-10-26](https://github.com/deokgu/deokgu/wiki/2021-10-26) : 😭😵
-- [2021-10-26](https://github.com/deokgu/deokgu/wiki/2021-10-27) : 🤐
+- [2021-10-27](https://github.com/deokgu/deokgu/wiki/2021-10-27) : 🤐
+- [2021-10-28](https://github.com/deokgu/deokgu/wiki/2021-10-28) : 😁🧐
+
 
 </details>
 
