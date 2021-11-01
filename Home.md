@@ -14,6 +14,8 @@
 - [2021-10-26](https://github.com/deokgu/deokgu/wiki/2021-10-26) : 😭😵
 - [2021-10-27](https://github.com/deokgu/deokgu/wiki/2021-10-27) : 🤐
 - [2021-10-28](https://github.com/deokgu/deokgu/wiki/2021-10-28) : 😁🧐
+- [2021-10-29](https://github.com/deokgu/deokgu/wiki/2021-10-29) : 😁🧐
+- [2021-10-30](https://github.com/deokgu/deokgu/wiki/2021-10-30) : 😁🧐
 
 
 </details>
@@ -22,6 +24,6 @@
 <details markdown="1">
 <summary>2021년 11월</summary>
 
-- [2021-10-20](https://github.com/deokgu/deokgu/wiki/2021-10-20) : 😁😁
+- [2021-11-01](https://github.com/deokgu/deokgu/wiki/2021-11-01) : 😁😁
 
 </details>
