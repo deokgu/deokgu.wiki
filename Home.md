@@ -17,7 +17,6 @@
 - [2021-10-29](https://github.com/deokgu/deokgu/wiki/2021-10-29) : 🙄
 - [2021-10-30](https://github.com/deokgu/deokgu/wiki/2021-10-30) : 😎
 
-
 </details>
 
 <br>
@@ -26,5 +25,15 @@
 
 - [2021-11-01](https://github.com/deokgu/deokgu/wiki/2021-11-01) : 🥱🤐
 - [2021-11-02](https://github.com/deokgu/deokgu/wiki/2021-11-02) : 😁
+- [2021-11-03](https://github.com/deokgu/deokgu/wiki/2021-11-03) : 😵🥴
 
 </details>
+
+<br>
+<details markdown="1">
+<summary>TODO</summary>
+
+- https://www.reviewnb.com/
+
+</details>
+
