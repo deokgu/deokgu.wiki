@@ -26,7 +26,9 @@
 - [2021-11-01](https://github.com/deokgu/deokgu/wiki/2021-11-01) : 🥱🤐
 - [2021-11-02](https://github.com/deokgu/deokgu/wiki/2021-11-02) : 😁
 - [2021-11-03](https://github.com/deokgu/deokgu/wiki/2021-11-03) : 😵🥴
-
+- [2021-11-04](https://github.com/deokgu/deokgu/wiki/2021-11-04) : 📖📑📦
+- [2021-11-05](https://github.com/deokgu/deokgu/wiki/2021-11-05) : 📖📑📦
+- 2021-11-06: 📦(진교 집으로)
 </details>
 
 <br>
