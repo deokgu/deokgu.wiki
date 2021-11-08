@@ -1,6 +1,6 @@
 ## TIL (Today I Learned)
 
-<details markdown="1">
+<details markdown="10">
 <summary>2021년 10월</summary>
 
 - [2021-10-20](https://github.com/deokgu/deokgu/wiki/2021-10-20) : 😁😁
@@ -20,7 +20,7 @@
 </details>
 
 <br>
-<details markdown="1">
+<details markdown="11">
 <summary>2021년 11월</summary>
 
 - [2021-11-01](https://github.com/deokgu/deokgu/wiki/2021-11-01) : 🥱🤐
@@ -29,9 +29,21 @@
 - [2021-11-04](https://github.com/deokgu/deokgu/wiki/2021-11-04) : 📖📑📦
 - [2021-11-05](https://github.com/deokgu/deokgu/wiki/2021-11-05) : 📖📑📦
 - 2021-11-06: 📦(진교 집으로)
+
+<br>
+
+- [2021-11-08](https://github.com/deokgu/deokgu/wiki/2021-11-08) : 🧐
+
 </details>
 
 <br>
+
+
+
+
+
+
+
 <details markdown="1">
 <summary>TODO</summary>
 
