@@ -50,6 +50,6 @@
 
 - https://www.reviewnb.com/
 - https://inf.run/YT34
-
+- https://blog.lunit.io/2019/04/25/ficklenetweakly-and-semi-supervised-semantic-image-segmentation-using-stochastic-inference/
 </details>
 
