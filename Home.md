@@ -33,6 +33,7 @@
 <br>
 
 - [2021-11-08](https://github.com/deokgu/deokgu/wiki/2021-11-08) : 🧐
+- [2021-11-09](https://github.com/deokgu/deokgu/wiki/2021-11-09) : 
 
 </details>
 
