@@ -33,17 +33,12 @@
 <br>
 
 - [2021-11-08](https://github.com/deokgu/deokgu/wiki/2021-11-08) : 🧐
-- [2021-11-09](https://github.com/deokgu/deokgu/wiki/2021-11-09) : 
+- [2021-11-09](https://github.com/deokgu/deokgu/wiki/2021-11-09) : 😉
+- [2021-11-10](https://github.com/deokgu/deokgu/wiki/2021-11-10) : 🤯
 
 </details>
 
 <br>
-
-
-
-
-
-
 
 <details markdown="1">
 <summary>TODO</summary>
@@ -51,5 +46,7 @@
 - https://www.reviewnb.com/
 - https://inf.run/YT34
 - https://blog.lunit.io/2019/04/25/ficklenetweakly-and-semi-supervised-semantic-image-segmentation-using-stochastic-inference/
+- github 꾸미기
+- 포토폴리오 작성하기 
 </details>
 
