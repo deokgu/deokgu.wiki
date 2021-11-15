@@ -38,7 +38,9 @@
 - 2021-11-11 : 😁🤩
 - 2021-11-12 : 😵
 - [2021-11-13](https://github.com/deokgu/deokgu/wiki/2021-11-13) : 🤗😎
+<br>
 
+- [2021-11-15](https://github.com/deokgu/deokgu/wiki/2021-11-15) : 👨‍💻
 </details>
 
 <br>
