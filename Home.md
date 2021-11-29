@@ -51,6 +51,10 @@
 - 2021-11-25: 🤐📦
 - [2021-11-26](https://github.com/deokgu/deokgu/wiki/2021-11-26) : 🧐
 
+<br>
+
+- [2021-11-29](https://github.com/deokgu/deokgu/wiki/2021-11-29): 🏃‍♂️😁
+
 </details>
 
 <br>
