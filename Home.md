@@ -54,10 +54,18 @@
 <br>
 
 - [2021-11-29](https://github.com/deokgu/deokgu/wiki/2021-11-29): 🏃‍♂️😁
+- [2021-11-30](https://github.com/deokgu/deokgu/wiki/2021-11-30): 🏋️‍♀️😁
 
 </details>
 
 <br>
+
+<details><summary>2021년 11월</summary>
+
+- [2021-12-01](https://github.com/deokgu/deokgu/wiki/2021-12-01): 🏃‍♂️😁
+
+</details>
+
 
 <details markdown="1">
 <summary>TODO</summary>
